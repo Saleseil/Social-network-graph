@@ -1,0 +1,23 @@
+13
+20
+Bogdan Nenad Marko Leo Lazar Andrija Sasa Viktor Vladimir Katarina Sara Andjela Petar
+Bogdan Nenad 0.3
+Bogdan Lazar 0.32
+Marko Nenad 0.64
+Lazar Leo 0.12
+Marko Andrija 0.57
+Lazar Marko 0.41
+Nenad Sasa 0.28
+Sasa Sara 0.78
+Andrija Sasa 0.9
+Andrija Viktor 0.24
+Leo Vladimir 0.76
+Sasa Andjela 0.34
+Sara Katarina 0.56
+Vladimir Viktor 0.17
+Viktor Katarina 0.89
+Katarina Petar 0.65
+Andjela Petar 0.2
+Sara Leo 0.61
+Vladimir Lazar 0.9
+Marko Bogdan 0.63
